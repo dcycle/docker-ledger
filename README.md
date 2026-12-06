@@ -35,3 +35,5 @@ Resources and links:
 * [dcycle/ledger on the Docker Hub](https://hub.docker.com/r/dcycle/ledger/).
 * [dcycle/ledger on the Github](https://github.com/dcycle/docker-ledger/).
 * [Command-line, double-entry accounting for agencies](https://blog.dcycle.com/blog/2019-03-04).
+
+This is a random string to trigger rebuilding: D3719779-9F3C-4850-AE35-FC67E39B4C5B
